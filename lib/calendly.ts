@@ -4,7 +4,7 @@
 
 export const CALENDLY_CONFIG = {
   // Default event URLs - replace with actual Calendly URLs
-  discoveryCall: "https://calendly.com/tallybee/30min-discovery-call",
+  discoveryCall: "https://calendly.com/tallybee/new-meeting-discovery-call",
   consultation: "https://calendly.com/tallybee/consultation",
 
   // Default prefill options

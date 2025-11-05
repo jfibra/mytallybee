@@ -20,7 +20,7 @@ interface CalendlyModalProps extends CalendlyEmbedProps {
 }
 
 export function CalendlyEmbed({
-  url = "https://calendly.com/ziy-mytallybee/30min",
+  url = "https://calendly.com/ziy-mytallybee/new-meeting",
   className,
   prefill,
 }: CalendlyEmbedProps) {
@@ -157,7 +157,7 @@ export function CalendlyEmbed({
 export function CalendlyModal({
   isOpen,
   onClose,
-  url = "https://calendly.com/ziy-mytallybee/30min",
+  url = "https://calendly.com/ziy-mytallybee/new-meeting",
   title = "Schedule a Consultation",
   prefill,
   className,
